@@ -1,0 +1,10 @@
+[project]
+name = "Randomized Vault Hunter"
+version = "1.0.0"
+description = "All six Vault Hunters' best skills on one character, a random hunter's action skill every time you use yours, and class mods with random skills. Your own build is kept safe and comes back when you turn it off."
+authors = [{ name = "Oreo" }]
+
+[tool.sdkmod]
+name = "Randomized Vault Hunter"
+supported_games = ["BL2"]
+coop_support = "Unknown"
